@@ -1,0 +1,13 @@
+package com.esfe.AcadControl;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class AcadControlApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(AcadControlApplication.class, args);
+	}
+
+}
